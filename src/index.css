@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+}
+body {
+  background-color: #f8faf9;
+  background-image: radial-gradient(circle at top left, #eaf5ef 0%, #ffffff 60%);
+}
+footer {
+  box-shadow: 0px -4px 30px rgba(0, 100, 50, 0.2);
+}
+body {
+  opacity: 0;
+  animation: fadeIn 1s ease-in forwards 1.5s;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+drop-shadow-[0_0_40px_#00ffb480]
+@keyframes gradientShift {
+  0% {
+    background: linear-gradient(
+      to bottom right,
+      #f0fff4,
+      #eafaf1,
+      #d9f2e3
+    );
+  }
+  100% {
+    background: linear-gradient(
+      to bottom right,
+      #ffffff,
+      #e4f5ec,
+      #d0f0df
+    );
+  }
+}
+.progress-appear {
+  animation: fadeInBar 0.8s ease-out;
+}
+
+@keyframes fadeInBar {
+  from {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+.hover-glow {
+  position: relative;
+}
+.hover-glow::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 1.5rem;
+  padding: 2px;
+  background: linear-gradient(90deg, #007a46, #00b96b);
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.4s ease-in-out;
+}
+.hover-glow:hover::after {
+  opacity: 1;
+}
+img {
+  will-change: transform;
+}
